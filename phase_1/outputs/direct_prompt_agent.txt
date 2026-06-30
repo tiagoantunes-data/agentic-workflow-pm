@@ -1,0 +1,3 @@
+The capital of France is Paris.
+
+Knowledge source: the DirectPromptAgent uses only the general knowledge already learned by the gpt-3.5-turbo model during its training. There is no system prompt, persona, or external knowledge added — the answer comes purely from the LLM's own parametric knowledge.

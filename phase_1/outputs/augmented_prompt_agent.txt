@@ -1,0 +1,4 @@
+Prompt: What is the capital of France?
+Agent response: Dear students, the capital of France is Paris.
+Knowledge source: general model knowledge, no external knowledge was supplied.
+Persona impact: the response should reflect the college professor persona and start with Dear students, if followed correctly.

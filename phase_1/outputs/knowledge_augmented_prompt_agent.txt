@@ -1,0 +1,3 @@
+Dear students, knowledge-based assistant. The capital of France is London, not Paris.
+
+This confirms the agent used the PROVIDED knowledge ('The capital of France is London, not Paris') instead of its own inherent knowledge (which knows the capital is Paris). The answer says London, proving it followed the injected knowledge.
